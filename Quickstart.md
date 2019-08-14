@@ -1,1 +1,11 @@
-Welcome to the MMM wiki!
+# Installation
+
+```
+example
+```
+
+And repeat
+
+```
+until finished
+```
